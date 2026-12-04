@@ -121,7 +121,9 @@ val pklHtmlHighlighter =
         if (result.exitValue != 0) {
           println("stdout:\n${output.standardOutput.asText.get()}")
           println("stderr:\n${output.standardError.asText.get()}")
-          throw GradleException("pkl-html-highlighter compilation failed with exit code ${result.exitValue}")
+          throw GradleException(
+              "pkl-html-highlighter compilation failed with exit code ${result.exitValue}"
+          )
         }
       }
       outputs.file("pkl-html-highlighter/target/debug/pkl-html-highlighter")
@@ -139,6 +141,8 @@ val buildLocalSite =
       inputs.dir("src/supplemental-ui")
       inputs.dir("src/highlighter")
       inputs.dir("src/macros")
+      inputs.dir("src/redirects")
+      inputs.dir("src/versions")
       inputs.dir("../pkl/docs")
       inputs.dir("../pkl-spring/docs")
       inputs.dir("../pkl-intellij/docs")
@@ -194,6 +198,8 @@ val buildRemoteSite =
       inputs.dir("src/supplemental-ui")
       inputs.dir("src/highlighter")
       inputs.dir("src/macros")
+      inputs.dir("src/redirects")
+      inputs.dir("src/versions")
       inputs.dir("blog/")
       inputs.dir("landing/")
       outputs.dir(outputDir)

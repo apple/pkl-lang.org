@@ -41,8 +41,8 @@
 
   function toggleNavbarMenu (e) {
     e.stopPropagation() // trap event
-    document.classList.toggle('is-clipped--navbar')
-    navbarBurger.setAttribute('aria-expanded', document.classList.contains('is-clipped--navbar').toString())
+    document.documentElement.classList.toggle('is-clipped--navbar')
+    navbarBurger.setAttribute('aria-expanded', document.documentElement.classList.contains('is-clipped--navbar').toString())
     const menu = document.getElementById("topbar-nav");
     if (menu.classList.toggle('is-active')) {
       menu.style.maxHeight = ''

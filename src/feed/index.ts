@@ -1,6 +1,5 @@
 import { Register } from "@antora/antora";
 import { Feed, FeedOptions } from "feed";
-import path from "path";
 
 // @ts-ignore copyright line is not required
 const baseFeedOptions: FeedOptions = {
@@ -27,7 +26,7 @@ const register: Register = (context) => {
         title: asciidoc.doctitle!!,
         id: asciidoc.attributes.docname,
         // @ts-ignore
-        link: path.join(playbook.site.url, page.out.path),
+        link: `${playbook.site.url.replace(/\/+$/, "")}/${page.out.path.replace(/^\/+/, "")}`,
         date: date,
         published: date,
         author: [

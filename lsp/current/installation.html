@@ -99,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="lsp" data-version="0.9.0">
+<div class="nav-container" data-component="lsp" data-version="0.10.0">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -126,14 +126,17 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Pkl Language Server</span>
-    <span class="version">0.9</span>
+    <span class="version">0.10</span>
   </div>
   <ul class="components">
     <li class="component">
       <div class="title"><a href="../../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../intellij/current/index.html">0.38</a>
+          <a href="../../intellij/current/index.html">0.39</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
           <a href="../../intellij/0.37/index.html">0.37</a>
@@ -258,7 +261,10 @@
       <div class="title"><a href="index.html">Pkl Language Server</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="index.html">0.9</a>
+          <a href="index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../0.9/index.html">0.9</a>
         </li>
         <li class="version">
           <a href="../0.8/index.html">0.8</a>
@@ -389,9 +395,10 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.9</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.10</button>
   <div class="version-menu">
-    <a class="version is-current" href="installation.html">0.9</a>
+    <a class="version is-current" href="installation.html">0.10</a>
+    <a class="version" href="../0.9/installation.html">0.9</a>
     <a class="version is-missing" href="../0.8/index.html">0.8</a>
     <a class="version is-missing" href="../0.7/index.html">0.7</a>
     <a class="version is-missing" href="../0.6/index.html">0.6</a>
@@ -402,7 +409,7 @@
     <a class="version is-missing" href="../0.1/index.html">0.1</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-lsp/edit/release/0.9/docs/modules/ROOT/pages/installation.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl-lsp/edit/release/0.10/docs/modules/ROOT/pages/installation.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -481,7 +488,7 @@ brew upgrade pkl-lsp   # or just `brew upgrade`</code></pre>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp 'https://github.com/apple/pkl-lsp/releases/download/0.9.0/pkl-lsp-macos-aarch64'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp 'https://github.com/apple/pkl-lsp/releases/download/0.10.0/pkl-lsp-macos-aarch64'
 chmod +x pkl-lsp
 ./pkl-lsp --version</code></pre>
 </div>
@@ -491,7 +498,7 @@ chmod +x pkl-lsp
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">pkl-lsp version 0.9.0</code></pre>
+<pre class="highlightjs highlight"><code class="language-none hljs">pkl-lsp version 0.10.0</code></pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -517,7 +524,7 @@ We do not publish a native executable for macOS/amd64.
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp 'https://github.com/apple/pkl-lsp/releases/download/0.9.0/pkl-lsp-linux-aarch64'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp 'https://github.com/apple/pkl-lsp/releases/download/0.10.0/pkl-lsp-linux-aarch64'
 chmod +x pkl-lsp
 ./pkl-lsp --version</code></pre>
 </div>
@@ -527,7 +534,7 @@ chmod +x pkl-lsp
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp 'https://github.com/apple/pkl-lsp/releases/download/0.9.0/pkl-lsp-linux-amd64'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp 'https://github.com/apple/pkl-lsp/releases/download/0.10.0/pkl-lsp-linux-amd64'
 chmod +x pkl-lsp
 ./pkl-lsp --version</code></pre>
 </div>
@@ -537,7 +544,7 @@ chmod +x pkl-lsp
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">pkl-lsp version 0.9.0</code></pre>
+<pre class="highlightjs highlight"><code class="language-none hljs">pkl-lsp version 0.10.0</code></pre>
 </div>
 </div>
 </div>
@@ -545,7 +552,7 @@ chmod +x pkl-lsp
 <h3 id="windows-executable"><a class="anchor" href="#windows-executable"></a><a class="link" href="#windows-executable">Windows Executable</a></h3>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://github.com/apple/pkl-lsp/releases/download/0.9.0/pkl-lsp-windows-amd64.exe' -OutFile pkl-lsp.exe
+<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://github.com/apple/pkl-lsp/releases/download/0.10.0/pkl-lsp-windows-amd64.exe' -OutFile pkl-lsp.exe
 .\pkl-lsp --version</code></pre>
 </div>
 </div>
@@ -554,7 +561,7 @@ chmod +x pkl-lsp
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-none hljs">pkl-lsp version 0.9.0</code></pre>
+<pre class="highlightjs highlight"><code class="language-none hljs">pkl-lsp version 0.10.0</code></pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -593,7 +600,7 @@ We currently do not support the aarch64 architecture for Windows.
 <div id="tabs-1-macoslinux--panel" class="tabpanel" aria-labelledby="tabs-1-macoslinux">
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp 'https://github.com/apple/pkl-lsp/releases/download/0.9.0/pkl-lsp-java'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp 'https://github.com/apple/pkl-lsp/releases/download/0.10.0/pkl-lsp-java'
 chmod +x pkl-lsp
 ./jpkl-lsp --version</code></pre>
 </div>
@@ -602,7 +609,7 @@ chmod +x pkl-lsp
 <div id="tabs-1-windows--panel" class="tabpanel" aria-labelledby="tabs-1-windows">
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://github.com/apple/pkl-lsp/releases/download/0.9.0/pkl-lsp-java' -OutFile jpkl-lsp.bat
+<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://github.com/apple/pkl-lsp/releases/download/0.10.0/pkl-lsp-java' -OutFile jpkl-lsp.bat
 .\jpkl-lsp --version</code></pre>
 </div>
 </div>
@@ -614,7 +621,7 @@ chmod +x pkl-lsp
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">pkl-lsp version 0.9.0</code></pre>
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">pkl-lsp version 0.10.0</code></pre>
 </div>
 </div>
 </div>
@@ -641,7 +648,7 @@ chmod +x pkl-lsp
 <div id="tabs-2-macoslinux--panel" class="tabpanel" aria-labelledby="tabs-2-macoslinux">
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp.jar 'https://repo1.maven.org/maven2/org/pkl-lang/pkl-lsp/0.9.0/pkl-lsp-0.9.0.jar'
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">curl -L -o pkl-lsp.jar 'https://repo1.maven.org/maven2/org/pkl-lang/pkl-lsp/0.10.0/pkl-lsp-0.10.0.jar'
 java -jar pkl-lsp.jar --version</code></pre>
 </div>
 </div>
@@ -649,7 +656,7 @@ java -jar pkl-lsp.jar --version</code></pre>
 <div id="tabs-2-windows--panel" class="tabpanel" aria-labelledby="tabs-2-windows">
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://repo1.maven.org/maven2/org/pkl-lang/pkl-lsp/0.9.0/pkl-lsp-0.9.0.jar' -OutFile pkl-lsp.jar
+<pre class="highlightjs highlight"><code class="language-PowerShell hljs" data-lang="PowerShell">Invoke-WebRequest 'https://repo1.maven.org/maven2/org/pkl-lang/pkl-lsp/0.10.0/pkl-lsp-0.10.0.jar' -OutFile pkl-lsp.jar
 java -jar pkl-lsp.jar --version</code></pre>
 </div>
 </div>
@@ -661,7 +668,7 @@ java -jar pkl-lsp.jar --version</code></pre>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">pkl-lsp version 0.9.0</code></pre>
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">pkl-lsp version 0.10.0</code></pre>
 </div>
 </div>
 <div class="admonitionblock note">

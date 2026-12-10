@@ -98,7 +98,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="lsp" data-version="0.9.0">
+<div class="nav-container" data-component="lsp" data-version="0.10.0">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -125,14 +125,17 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Pkl Language Server</span>
-    <span class="version">0.9</span>
+    <span class="version">0.10</span>
   </div>
   <ul class="components">
     <li class="component">
       <div class="title"><a href="../../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../intellij/current/index.html">0.38</a>
+          <a href="../../intellij/current/index.html">0.39</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
           <a href="../../intellij/0.37/index.html">0.37</a>
@@ -257,7 +260,10 @@
       <div class="title"><a href="index.html">Pkl Language Server</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="index.html">0.9</a>
+          <a href="index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../0.9/index.html">0.9</a>
         </li>
         <li class="version">
           <a href="../0.8/index.html">0.8</a>
@@ -388,9 +394,10 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.9</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.10</button>
   <div class="version-menu">
-    <a class="version is-current" href="CHANGELOG.html">0.9</a>
+    <a class="version is-current" href="CHANGELOG.html">0.10</a>
+    <a class="version" href="../0.9/CHANGELOG.html">0.9</a>
     <a class="version" href="../0.8/CHANGELOG.html">0.8</a>
     <a class="version" href="../0.7/CHANGELOG.html">0.7</a>
     <a class="version" href="../0.6/CHANGELOG.html">0.6</a>
@@ -401,7 +408,7 @@
     <a class="version" href="../0.1/CHANGELOG.html">0.1</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-lsp/edit/release/0.9/docs/modules/ROOT/pages/CHANGELOG.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl-lsp/edit/release/0.10/docs/modules/ROOT/pages/CHANGELOG.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -410,10 +417,38 @@
 <article class="doc">
 <h1 class="page">Changelog</h1>
 <div class="sect1">
-<h2 id="release-0.9.0"><a class="anchor" href="#release-0.9.0"></a><a class="link" href="#release-0.9.0">0.9.0 (2026-11-06)</a></h2>
+<h2 id="release-0.10.0"><a class="anchor" href="#release-0.10.0"></a><a class="link" href="#release-0.10.0">0.10.0 (2026-12-10)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
 <h3 id="additions"><a class="anchor" href="#additions"></a><a class="link" href="#additions">Additions</a></h3>
+<div class="ulist">
+<ul>
+<li>
+<p>Add support for resolving modules provided by external readers (<a href="https://github.com/apple/pkl-lsp/pull/279">#279</a>).</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="fixes"><a class="anchor" href="#fixes"></a><a class="link" href="#fixes">Fixes</a></h3>
+<div class="ulist">
+<ul>
+<li>
+<p>Fix reference access when following subscript through typealias (<a href="https://github.com/apple/pkl-lsp/pull/278">#278</a>).</p>
+</li>
+<li>
+<p>Fix handling of doc comments separated by blank lines (<a href="https://github.com/apple/pkl-lsp/pull/280">#280</a>).</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="release-0.9.0"><a class="anchor" href="#release-0.9.0"></a><a class="link" href="#release-0.9.0">0.9.0 (2026-11-06)</a></h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="additions-2"><a class="anchor" href="#additions-2"></a><a class="link" href="#additions-2">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -457,7 +492,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes"><a class="anchor" href="#fixes"></a><a class="link" href="#fixes">Fixes</a></h3>
+<h3 id="fixes-2"><a class="anchor" href="#fixes-2"></a><a class="link" href="#fixes-2">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -534,7 +569,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-2"><a class="anchor" href="#fixes-2"></a><a class="link" href="#fixes-2">Fixes</a></h3>
+<h3 id="fixes-3"><a class="anchor" href="#fixes-3"></a><a class="link" href="#fixes-3">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -565,7 +600,7 @@
 <h2 id="release-0.7.1"><a class="anchor" href="#release-0.7.1"></a><a class="link" href="#release-0.7.1">0.7.1 (2026-06-08)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-3"><a class="anchor" href="#fixes-3"></a><a class="link" href="#fixes-3">Fixes</a></h3>
+<h3 id="fixes-4"><a class="anchor" href="#fixes-4"></a><a class="link" href="#fixes-4">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -606,7 +641,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-4"><a class="anchor" href="#fixes-4"></a><a class="link" href="#fixes-4">Fixes</a></h3>
+<h3 id="fixes-5"><a class="anchor" href="#fixes-5"></a><a class="link" href="#fixes-5">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -672,7 +707,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-5"><a class="anchor" href="#fixes-5"></a><a class="link" href="#fixes-5">Fixes</a></h3>
+<h3 id="fixes-6"><a class="anchor" href="#fixes-6"></a><a class="link" href="#fixes-6">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -709,7 +744,7 @@
 <h2 id="release-0.5.3"><a class="anchor" href="#release-0.5.3"></a><a class="link" href="#release-0.5.3">0.5.3 (2025-12-16)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-6"><a class="anchor" href="#fixes-6"></a><a class="link" href="#fixes-6">Fixes</a></h3>
+<h3 id="fixes-7"><a class="anchor" href="#fixes-7"></a><a class="link" href="#fixes-7">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -747,7 +782,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-7"><a class="anchor" href="#fixes-7"></a><a class="link" href="#fixes-7">Fixes</a></h3>
+<h3 id="fixes-8"><a class="anchor" href="#fixes-8"></a><a class="link" href="#fixes-8">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -775,7 +810,7 @@
 <h2 id="release-0.5.1"><a class="anchor" href="#release-0.5.1"></a><a class="link" href="#release-0.5.1">0.5.1 (2025-11-05)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-8"><a class="anchor" href="#fixes-8"></a><a class="link" href="#fixes-8">Fixes</a></h3>
+<h3 id="fixes-9"><a class="anchor" href="#fixes-9"></a><a class="link" href="#fixes-9">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -816,7 +851,7 @@
 <h2 id="release-0.5.0"><a class="anchor" href="#release-0.5.0"></a><a class="link" href="#release-0.5.0">0.5.0 (2025-11-04)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-9"><a class="anchor" href="#fixes-9"></a><a class="link" href="#fixes-9">Fixes</a></h3>
+<h3 id="fixes-10"><a class="anchor" href="#fixes-10"></a><a class="link" href="#fixes-10">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -879,7 +914,7 @@
 <h2 id="release-0.4.0"><a class="anchor" href="#release-0.4.0"></a><a class="link" href="#release-0.4.0">0.4.0 (2025-07-28)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-10"><a class="anchor" href="#fixes-10"></a><a class="link" href="#fixes-10">Fixes</a></h3>
+<h3 id="fixes-11"><a class="anchor" href="#fixes-11"></a><a class="link" href="#fixes-11">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -912,7 +947,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="additions-2"><a class="anchor" href="#additions-2"></a><a class="link" href="#additions-2">Additions</a></h3>
+<h3 id="additions-3"><a class="anchor" href="#additions-3"></a><a class="link" href="#additions-3">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -943,7 +978,7 @@
 <h2 id="release-0.3.2"><a class="anchor" href="#release-0.3.2"></a><a class="link" href="#release-0.3.2">0.3.2 (2025-04-24)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-11"><a class="anchor" href="#fixes-11"></a><a class="link" href="#fixes-11">Fixes</a></h3>
+<h3 id="fixes-12"><a class="anchor" href="#fixes-12"></a><a class="link" href="#fixes-12">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -961,7 +996,7 @@
 <h2 id="release-0.3.1"><a class="anchor" href="#release-0.3.1"></a><a class="link" href="#release-0.3.1">0.3.1 (2025-04-17)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-12"><a class="anchor" href="#fixes-12"></a><a class="link" href="#fixes-12">Fixes</a></h3>
+<h3 id="fixes-13"><a class="anchor" href="#fixes-13"></a><a class="link" href="#fixes-13">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -979,7 +1014,7 @@
 <p>This change adds many more diagnostics to better match the capabilities of pkl-intellij.</p>
 </div>
 <div class="sect2">
-<h3 id="fixes-13"><a class="anchor" href="#fixes-13"></a><a class="link" href="#fixes-13">Fixes</a></h3>
+<h3 id="fixes-14"><a class="anchor" href="#fixes-14"></a><a class="link" href="#fixes-14">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1023,7 +1058,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="additions-3"><a class="anchor" href="#additions-3"></a><a class="link" href="#additions-3">Additions</a></h3>
+<h3 id="additions-4"><a class="anchor" href="#additions-4"></a><a class="link" href="#additions-4">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1076,7 +1111,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-14"><a class="anchor" href="#fixes-14"></a><a class="link" href="#fixes-14">Fixes</a></h3>
+<h3 id="fixes-15"><a class="anchor" href="#fixes-15"></a><a class="link" href="#fixes-15">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1142,7 +1177,7 @@
 <h2 id="release-0.1.1"><a class="anchor" href="#release-0.1.1"></a><a class="link" href="#release-0.1.1">0.1.1 (2024-10-10)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-4"><a class="anchor" href="#additions-4"></a><a class="link" href="#additions-4">Additions</a></h3>
+<h3 id="additions-5"><a class="anchor" href="#additions-5"></a><a class="link" href="#additions-5">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>

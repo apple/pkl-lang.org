@@ -98,7 +98,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="intellij" data-version="0.38.0">
+<div class="nav-container" data-component="intellij" data-version="0.39.0">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -155,14 +155,17 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">IntelliJ Plugin</span>
-    <span class="version">0.38</span>
+    <span class="version">0.39</span>
   </div>
   <ul class="components">
     <li class="component is-current">
       <div class="title"><a href="index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="index.html">0.38</a>
+          <a href="index.html">0.39</a>
+        </li>
+        <li class="version">
+          <a href="../0.38/index.html">0.38</a>
         </li>
         <li class="version">
           <a href="../0.37/index.html">0.37</a>
@@ -287,7 +290,10 @@
       <div class="title"><a href="../../lsp/current/index.html">Pkl Language Server</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../lsp/current/index.html">0.9</a>
+          <a href="../../lsp/current/index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../../lsp/0.9/index.html">0.9</a>
         </li>
         <li class="version">
           <a href="../../lsp/0.8/index.html">0.8</a>
@@ -418,9 +424,10 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.38</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.39</button>
   <div class="version-menu">
-    <a class="version is-current" href="changelog.html">0.38</a>
+    <a class="version is-current" href="changelog.html">0.39</a>
+    <a class="version" href="../0.38/changelog.html">0.38</a>
     <a class="version" href="../0.37/changelog.html">0.37</a>
     <a class="version" href="../0.36/changelog.html">0.36</a>
     <a class="version" href="../0.35/changelog.html">0.35</a>
@@ -435,7 +442,7 @@
     <a class="version" href="../0.26/changelog.html">0.26</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-intellij/edit/release/0.38/docs/modules/ROOT/pages/changelog.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl-intellij/edit/release/0.39/docs/modules/ROOT/pages/changelog.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -444,10 +451,58 @@
 <article class="doc">
 <h1 class="page">Changelog</h1>
 <div class="sect1">
-<h2 id="release-0.38.0"><a class="anchor" href="#release-0.38.0"></a><a class="link" href="#release-0.38.0">0.38.0 (2026-11-06)</a></h2>
+<h2 id="release-0.39.0"><a class="anchor" href="#release-0.39.0"></a><a class="link" href="#release-0.39.0">0.39.0 (2026-12-10)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
 <h3 id="additions"><a class="anchor" href="#additions"></a><a class="link" href="#additions">Additions</a></h3>
+<div class="ulist">
+<ul>
+<li>
+<p>Add support for resolving modules through external readers (<a href="https://github.com/apple/pkl-intellij/pull/295">#295</a>).</p>
+<div class="paragraph">
+<p>External readers which are declared in a <code>PklProject</code> file, or configured through editor settings, will be resolved and analyzed.
+Editor settings can be found in Settings &gt; Languages &amp; Frameworks &gt; Pkl.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="fixes"><a class="anchor" href="#fixes"></a><a class="link" href="#fixes">Fixes</a></h3>
+<div class="ulist">
+<ul>
+<li>
+<p>Fix subscript reference access (<a href="https://github.com/apple/pkl-intellij/pull/293">#293</a>).</p>
+</li>
+<li>
+<p>Prevent background download task hang when Pkl CLI fails to start (<a href="https://github.com/apple/pkl-intellij/pull/294">#294</a>).</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="contributors"><a class="anchor" href="#contributors"></a><a class="link" href="#contributors">Contributors ❤️</a></h3>
+<div class="paragraph">
+<p>We would like to thank the contributors to this release (in alphabetical order):</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="https://github.com/bioball">@bioball</a></p>
+</li>
+<li>
+<p><a href="https://github.com/mangeshraut712">@mangeshraut712</a></p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="release-0.38.0"><a class="anchor" href="#release-0.38.0"></a><a class="link" href="#release-0.38.0">0.38.0 (2026-11-06)</a></h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="additions-2"><a class="anchor" href="#additions-2"></a><a class="link" href="#additions-2">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -482,7 +537,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes"><a class="anchor" href="#fixes"></a><a class="link" href="#fixes">Fixes</a></h3>
+<h3 id="fixes-2"><a class="anchor" href="#fixes-2"></a><a class="link" href="#fixes-2">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -513,7 +568,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors"><a class="anchor" href="#contributors"></a><a class="link" href="#contributors">Contributors ❤️</a></h3>
+<h3 id="contributors-2"><a class="anchor" href="#contributors-2"></a><a class="link" href="#contributors-2">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -546,7 +601,7 @@
 <h2 id="release-0.37.1"><a class="anchor" href="#release-0.37.1"></a><a class="link" href="#release-0.37.1">0.37.1 (2026-09-14)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-2"><a class="anchor" href="#fixes-2"></a><a class="link" href="#fixes-2">Fixes</a></h3>
+<h3 id="fixes-3"><a class="anchor" href="#fixes-3"></a><a class="link" href="#fixes-3">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -578,7 +633,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-2"><a class="anchor" href="#contributors-2"></a><a class="link" href="#contributors-2">Contributors ❤️</a></h3>
+<h3 id="contributors-3"><a class="anchor" href="#contributors-3"></a><a class="link" href="#contributors-3">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -599,7 +654,7 @@
 <h2 id="release-0.37.0"><a class="anchor" href="#release-0.37.0"></a><a class="link" href="#release-0.37.0">0.37.0 (2026-07-08)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-2"><a class="anchor" href="#additions-2"></a><a class="link" href="#additions-2">Additions</a></h3>
+<h3 id="additions-3"><a class="anchor" href="#additions-3"></a><a class="link" href="#additions-3">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -639,7 +694,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-3"><a class="anchor" href="#fixes-3"></a><a class="link" href="#fixes-3">Fixes</a></h3>
+<h3 id="fixes-4"><a class="anchor" href="#fixes-4"></a><a class="link" href="#fixes-4">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -661,7 +716,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-3"><a class="anchor" href="#contributors-3"></a><a class="link" href="#contributors-3">Contributors ❤️</a></h3>
+<h3 id="contributors-4"><a class="anchor" href="#contributors-4"></a><a class="link" href="#contributors-4">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -701,7 +756,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-4"><a class="anchor" href="#contributors-4"></a><a class="link" href="#contributors-4">Contributors ❤️</a></h3>
+<h3 id="contributors-5"><a class="anchor" href="#contributors-5"></a><a class="link" href="#contributors-5">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -732,7 +787,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-4"><a class="anchor" href="#fixes-4"></a><a class="link" href="#fixes-4">Fixes</a></h3>
+<h3 id="fixes-5"><a class="anchor" href="#fixes-5"></a><a class="link" href="#fixes-5">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -745,7 +800,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-5"><a class="anchor" href="#contributors-5"></a><a class="link" href="#contributors-5">Contributors ❤️</a></h3>
+<h3 id="contributors-6"><a class="anchor" href="#contributors-6"></a><a class="link" href="#contributors-6">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -766,7 +821,7 @@
 <h2 id="release-0.35.1"><a class="anchor" href="#release-0.35.1"></a><a class="link" href="#release-0.35.1">0.35.1 (2025-12-15)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-5"><a class="anchor" href="#fixes-5"></a><a class="link" href="#fixes-5">Fixes</a></h3>
+<h3 id="fixes-6"><a class="anchor" href="#fixes-6"></a><a class="link" href="#fixes-6">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -782,7 +837,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-6"><a class="anchor" href="#contributors-6"></a><a class="link" href="#contributors-6">Contributors ❤️</a></h3>
+<h3 id="contributors-7"><a class="anchor" href="#contributors-7"></a><a class="link" href="#contributors-7">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -819,7 +874,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-7"><a class="anchor" href="#contributors-7"></a><a class="link" href="#contributors-7">Contributors ❤️</a></h3>
+<h3 id="contributors-8"><a class="anchor" href="#contributors-8"></a><a class="link" href="#contributors-8">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -843,7 +898,7 @@
 <h2 id="release-0.34.1"><a class="anchor" href="#release-0.34.1"></a><a class="link" href="#release-0.34.1">0.34.1 (2025-11-07)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-6"><a class="anchor" href="#fixes-6"></a><a class="link" href="#fixes-6">Fixes</a></h3>
+<h3 id="fixes-7"><a class="anchor" href="#fixes-7"></a><a class="link" href="#fixes-7">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -853,7 +908,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-8"><a class="anchor" href="#contributors-8"></a><a class="link" href="#contributors-8">Contributors ❤️</a></h3>
+<h3 id="contributors-9"><a class="anchor" href="#contributors-9"></a><a class="link" href="#contributors-9">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -871,7 +926,7 @@
 <h2 id="release-0.34.0"><a class="anchor" href="#release-0.34.0"></a><a class="link" href="#release-0.34.0">0.34.0 (2025-11-06)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-3"><a class="anchor" href="#additions-3"></a><a class="link" href="#additions-3">Additions</a></h3>
+<h3 id="additions-4"><a class="anchor" href="#additions-4"></a><a class="link" href="#additions-4">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -897,7 +952,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-7"><a class="anchor" href="#fixes-7"></a><a class="link" href="#fixes-7">Fixes</a></h3>
+<h3 id="fixes-8"><a class="anchor" href="#fixes-8"></a><a class="link" href="#fixes-8">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -917,7 +972,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-9"><a class="anchor" href="#contributors-9"></a><a class="link" href="#contributors-9">Contributors ❤️</a></h3>
+<h3 id="contributors-10"><a class="anchor" href="#contributors-10"></a><a class="link" href="#contributors-10">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -944,7 +999,7 @@
 <h2 id="release-0.33.0"><a class="anchor" href="#release-0.33.0"></a><a class="link" href="#release-0.33.0">0.33.0 (2025-07-28)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-8"><a class="anchor" href="#fixes-8"></a><a class="link" href="#fixes-8">Fixes</a></h3>
+<h3 id="fixes-9"><a class="anchor" href="#fixes-9"></a><a class="link" href="#fixes-9">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -973,7 +1028,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-10"><a class="anchor" href="#contributors-10"></a><a class="link" href="#contributors-10">Contributors ❤️</a></h3>
+<h3 id="contributors-11"><a class="anchor" href="#contributors-11"></a><a class="link" href="#contributors-11">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -997,7 +1052,7 @@
 <h2 id="release-0.32.0"><a class="anchor" href="#release-0.32.0"></a><a class="link" href="#release-0.32.0">0.32.0 (2025-02-27)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-9"><a class="anchor" href="#fixes-9"></a><a class="link" href="#fixes-9">Fixes</a></h3>
+<h3 id="fixes-10"><a class="anchor" href="#fixes-10"></a><a class="link" href="#fixes-10">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1037,7 +1092,7 @@
 <h2 id="release-0.31.0"><a class="anchor" href="#release-0.31.0"></a><a class="link" href="#release-0.31.0">0.31.0 (2024-11-11)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-10"><a class="anchor" href="#fixes-10"></a><a class="link" href="#fixes-10">Fixes</a></h3>
+<h3 id="fixes-11"><a class="anchor" href="#fixes-11"></a><a class="link" href="#fixes-11">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1066,7 +1121,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-11"><a class="anchor" href="#contributors-11"></a><a class="link" href="#contributors-11">Contributors ❤️</a></h3>
+<h3 id="contributors-12"><a class="anchor" href="#contributors-12"></a><a class="link" href="#contributors-12">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>
@@ -1087,7 +1142,7 @@
 <h2 id="release-0.30.1"><a class="anchor" href="#release-0.30.1"></a><a class="link" href="#release-0.30.1">0.30.1 (2024-10-10)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-11"><a class="anchor" href="#fixes-11"></a><a class="link" href="#fixes-11">Fixes</a></h3>
+<h3 id="fixes-12"><a class="anchor" href="#fixes-12"></a><a class="link" href="#fixes-12">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1112,7 +1167,7 @@
 <h2 id="release-0.30.0"><a class="anchor" href="#release-0.30.0"></a><a class="link" href="#release-0.30.0">0.30.0 (2024-08-13)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-12"><a class="anchor" href="#fixes-12"></a><a class="link" href="#fixes-12">Fixes</a></h3>
+<h3 id="fixes-13"><a class="anchor" href="#fixes-13"></a><a class="link" href="#fixes-13">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1142,7 +1197,7 @@
 <h2 id="release-0.28.0"><a class="anchor" href="#release-0.28.0"></a><a class="link" href="#release-0.28.0">0.28.0 (2024-07-25)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-13"><a class="anchor" href="#fixes-13"></a><a class="link" href="#fixes-13">Fixes</a></h3>
+<h3 id="fixes-14"><a class="anchor" href="#fixes-14"></a><a class="link" href="#fixes-14">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1192,7 +1247,7 @@
 <h2 id="release-0.27.0"><a class="anchor" href="#release-0.27.0"></a><a class="link" href="#release-0.27.0">0.27.0 (2024-06-20)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-14"><a class="anchor" href="#fixes-14"></a><a class="link" href="#fixes-14">Fixes</a></h3>
+<h3 id="fixes-15"><a class="anchor" href="#fixes-15"></a><a class="link" href="#fixes-15">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1252,7 +1307,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-12"><a class="anchor" href="#contributors-12"></a><a class="link" href="#contributors-12">Contributors ❤️</a></h3>
+<h3 id="contributors-13"><a class="anchor" href="#contributors-13"></a><a class="link" href="#contributors-13">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>We would like to thank the contributors to this release (in alphabetical order):</p>
 </div>

@@ -99,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="lsp" data-version="0.9.0">
+<div class="nav-container" data-component="lsp" data-version="0.10.0">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -126,14 +126,17 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Pkl Language Server</span>
-    <span class="version">0.9</span>
+    <span class="version">0.10</span>
   </div>
   <ul class="components">
     <li class="component">
       <div class="title"><a href="../../intellij/current/index.html">IntelliJ Plugin</a></div>
       <ul class="versions">
         <li class="version is-latest">
-          <a href="../../intellij/current/index.html">0.38</a>
+          <a href="../../intellij/current/index.html">0.39</a>
+        </li>
+        <li class="version">
+          <a href="../../intellij/0.38/index.html">0.38</a>
         </li>
         <li class="version">
           <a href="../../intellij/0.37/index.html">0.37</a>
@@ -258,7 +261,10 @@
       <div class="title"><a href="index.html">Pkl Language Server</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="index.html">0.9</a>
+          <a href="index.html">0.10</a>
+        </li>
+        <li class="version">
+          <a href="../0.9/index.html">0.9</a>
         </li>
         <li class="version">
           <a href="../0.8/index.html">0.8</a>
@@ -389,9 +395,10 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.9</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.10</button>
   <div class="version-menu">
-    <a class="version is-current" href="integration.html">0.9</a>
+    <a class="version is-current" href="integration.html">0.10</a>
+    <a class="version" href="../0.9/integration.html">0.9</a>
     <a class="version" href="../0.8/integration.html">0.8</a>
     <a class="version" href="../0.7/integration.html">0.7</a>
     <a class="version" href="../0.6/integration.html">0.6</a>
@@ -402,7 +409,7 @@
     <a class="version" href="../0.1/integration.html">0.1</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-lsp/edit/release/0.9/docs/modules/ROOT/pages/integration.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl-lsp/edit/release/0.10/docs/modules/ROOT/pages/integration.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -538,6 +545,12 @@
 <td class="tableblock halign-left valign-top"><p class="tableblock">String Array</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Workspace-relative directories to resolve <code>modulepath:</code> URIs against.</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><code>[]</code></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>pkl.externalModuleReaders</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Object</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">External module readers, keyed by URI scheme. Each value is an object with <code>executable</code> (String), and optional <code>arguments</code> (String Array) and <code>workingDir</code> (String). Readers declared in a <code>PklProject</code> take precedence. Relative paths are resolved against the workspace roots, in order; executables without a path separator are looked up on the <code>PATH</code>.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>{}</code></p></td>
 </tr>
 </tbody>
 </table>

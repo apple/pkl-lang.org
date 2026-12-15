@@ -99,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="swift" data-version="0.10.0">
+<div class="nav-container" data-component="swift" data-version="0.11.0">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -132,7 +132,7 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Pkl Swift Bindings</span>
-    <span class="version">0.10</span>
+    <span class="version">0.11</span>
   </div>
   <ul class="components">
     <li class="component">
@@ -305,7 +305,10 @@
       <div class="title"><a href="index.html">Pkl Swift Bindings</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="index.html">0.10</a>
+          <a href="index.html">0.11</a>
+        </li>
+        <li class="version">
+          <a href="../0.10/index.html">0.10</a>
         </li>
         <li class="version">
           <a href="../0.9/index.html">0.9</a>
@@ -404,9 +407,10 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.10</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.11</button>
   <div class="version-menu">
-    <a class="version is-current" href="codegen.html">0.10</a>
+    <a class="version is-current" href="codegen.html">0.11</a>
+    <a class="version" href="../0.10/codegen.html">0.10</a>
     <a class="version" href="../0.9/codegen.html">0.9</a>
     <a class="version" href="../0.8/codegen.html">0.8</a>
     <a class="version" href="../0.7/codegen.html">0.7</a>
@@ -417,7 +421,7 @@
     <a class="version" href="../0.2/codegen.html">0.2</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-swift/edit/release/0.10/docs/modules/ROOT/pages/codegen.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl-swift/edit/release/0.11/docs/modules/ROOT/pages/codegen.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -552,6 +556,14 @@ For usage instructions, consult the <a href="quickstart.html#codegen" class="xre
 <td class="tableblock halign-left valign-top"><p class="tableblock"><code>PklSwift.Duration</code></p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>net.Url</code> <sup class="footnote">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Foundation.URL</code></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Uri</code> <sup class="footnote">[<a id="_footnoteref_2" class="footnote" href="#_footnotedef_2" title="View footnote.">2</a>]</sup></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>Foundation.URL</code></p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><code>IntSeq</code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Not supported</p></td>
 </tr>
@@ -573,7 +585,7 @@ For usage instructions, consult the <a href="quickstart.html#codegen" class="xre
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Unions (<code>A|B|C</code>)</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code>AnyHashable?</code> <sup class="footnote">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>AnyHashable?</code> <sup class="footnote">[<a id="_footnoteref_3" class="footnote" href="#_footnotedef_3" title="View footnote.">3</a>]</sup></p></td>
 </tr>
 </tbody>
 </table>
@@ -616,7 +628,7 @@ For usage instructions, consult the <a href="quickstart.html#codegen" class="xre
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><code>class Person extends Being</code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">&lt;none&gt;</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code>struct Person: Being</code> <sup class="footnote">[<a id="_footnoteref_2" class="footnote" href="#_footnotedef_2" title="View footnote.">2</a>]</sup></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>struct Person: Being</code> <sup class="footnote">[<a id="_footnoteref_4" class="footnote" href="#_footnotedef_4" title="View footnote.">4</a>]</sup></p></td>
 </tr>
 </tbody>
 </table>
@@ -690,7 +702,7 @@ annotation must be used on at least one of these declarations so the resulting n
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">import</span> <span class="hljs-string">&quot;package://pkg.pkl-lang.org/pkl-swift/pkl.swift@0.10.0#/swift.pkl&quot;</span>
+<pre class="highlightjs highlight"><code class="language-pkl hljs" data-lang="pkl"><span class="hljs-keyword">import</span> <span class="hljs-string">&quot;package://pkg.pkl-lang.org/pkl-swift/pkl.swift@0.11.0#/swift.pkl&quot;</span>
 
 <span class="hljs-operator">@</span>swift<span class="hljs-punctuation">.</span><span class="hljs-title class_">Name</span> <span class="hljs-punctuation">{</span> <span class="hljs-property">value</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;MyCoolApplication&quot;</span> <span class="hljs-punctuation">}</span>
 <span class="hljs-keyword">class</span> <span class="hljs-title class_">My_Application</span>
@@ -703,10 +715,16 @@ annotation must be used on at least one of these declarations so the resulting n
 <div id="footnotes">
 <hr>
 <div class="footnote" id="_footnotedef_1">
-<a href="#_footnoteref_1">1</a>. To represent unions as enums, they must be assigned to a typealias. For reference, see <a href="#enums">enums</a>.
+<a href="#_footnoteref_1">1</a>. Introduced in Pkl 0.33.
 </div>
 <div class="footnote" id="_footnotedef_2">
-<a href="#_footnoteref_2">2</a>. all properties from <code>class Being</code> are added to this struct
+<a href="#_footnoteref_2">2</a>. Before Pkl 0.33, <code>Uri</code> is an unvalidated <code>String</code>. Decoding fails if the value is not accepted by <code>URL(string:)</code>.
+</div>
+<div class="footnote" id="_footnotedef_3">
+<a href="#_footnoteref_3">3</a>. To represent unions as enums, they must be assigned to a typealias. For reference, see <a href="#enums">enums</a>.
+</div>
+<div class="footnote" id="_footnotedef_4">
+<a href="#_footnoteref_4">4</a>. all properties from <code>class Being</code> are added to this struct
 </div>
 </div>
 <nav class="pagination">

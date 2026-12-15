@@ -2,13 +2,13 @@
 <html lang="en-US">
   <head>
     <meta charset="UTF-8">
-    <title>Generator (pkg.pkl-lang.org/pkl-swift/pkl.swift:0.10.0) • Packages</title>
+    <title>Generator (pkg.pkl-lang.org/pkl-swift/pkl.swift:0.11.0) • Packages</title>
     <script src="../../../../../scripts/pkldoc.js" defer="defer"></script>
     <script type="module">
       import perPackageData from "../../../../../data/pkg.pkl-lang.org/pkl-swift/pkl.swift/_/Generator/index.json" with { type: "json" }
-      import perPackageVersionData from "../../../../../data/pkg.pkl-lang.org/pkl-swift/pkl.swift/0.10.0/Generator/index.json" with { type: "json" }
+      import perPackageVersionData from "../../../../../data/pkg.pkl-lang.org/pkl-swift/pkl.swift/0.11.0/Generator/index.json" with { type: "json" }
 
-      runtimeData.knownVersions(perPackageData.knownVersions, "0.10.0");
+      runtimeData.knownVersions(perPackageData.knownVersions, "0.11.0");
       runtimeData.knownUsagesOrSubtypes("known-subtypes", perPackageVersionData.knownSubtypes);
       runtimeData.knownUsagesOrSubtypes("known-usages", perPackageVersionData.knownUsages);
             </script>
@@ -22,10 +22,10 @@
   <body onload="onLoad()">
     <header>
       <div id="doc-title"><a href="../../../../../index.html">Packages</a></div>
-      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkg.pkl-lang.org/pkl-swift/pkl.swift" data-package-version="0.10.0" data-package-url-prefix="../" data-module-name="pkl.swift.Generator" data-root-url-prefix="../../../../../"></div>
+      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkg.pkl-lang.org/pkl-swift/pkl.swift" data-package-version="0.11.0" data-package-url-prefix="../" data-module-name="pkl.swift.Generator" data-root-url-prefix="../../../../../"></div>
     </header>
     <main><a class="declaration-parent-link" href="../../../../../index.html">Packages</a> &gt; <a class="declaration-parent-link" href="../index.html">pkg.pkl-lang.org/pkl-swift/pkl.swift</a>
-      <h1 id="declaration-title">pkl.swift.Generator<span id="declaration-version">0.10.0</span></h1>
+      <h1 id="declaration-title">pkl.swift.Generator<span id="declaration-version">0.11.0</span></h1>
       <ul class="member-group-links">
         <li><a href="#_properties">Properties</a></li>
         <li><a href="#_methods">Methods</a></li>
@@ -37,11 +37,11 @@
         <div class="doc-comment"><p>Generates Swift sources from Pkl</p></div>
         <dl class="member-info">
           <dt class="">Module URI:</dt>
-          <dd><span class="import-uri">package://pkg.pkl-lang.org/pkl-swift/pkl.swift@0.10.0#/Generator.pkl</span><i class="copy-uri-button material-icons">content_copy</i></dd>
+          <dd><span class="import-uri">package://pkg.pkl-lang.org/pkl-swift/pkl.swift@0.11.0#/Generator.pkl</span><i class="copy-uri-button material-icons">content_copy</i></dd>
           <dt class="">Pkl version:</dt>
           <dd>0.29.0 or higher</dd>
           <dt class="">Source code:</dt>
-          <dd><a href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl">Generator.pkl</a></dd>
+          <dd><a href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl">Generator.pkl</a></dd>
           <dt class="runtime-data hidden">Known subtypes in package:</dt>
           <dd id="known-subtypes" class="runtime-data hidden"></dd>
           <dt class="runtime-data hidden">Known usages in package:</dt>
@@ -75,7 +75,7 @@ command line.</p></div>
                 <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">moduleToGenerate</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/Module.html" class="name-ref">Module</a><a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl#L31-L31">Source</a></div>
+                <div class="member-signature"><span class="name-decl">moduleToGenerate</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/Module.html" class="name-ref">Module</a><a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl#L31-L31">Source</a></div>
                 <div class="doc-comment"><p>The module that should be generated.</p></div>
               </div>
             </div>
@@ -87,7 +87,7 @@ command line.</p></div>
                 <div class="member-modifiers"></div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">indent</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/String.html" class="name-ref">String</a><a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl#L34-L34">Source</a></div>
+                <div class="member-signature"><span class="name-decl">indent</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/String.html" class="name-ref">String</a><a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl#L34-L34">Source</a></div>
                 <div class="doc-comment"><p>The indentation applied to rendered Swift code.</p></div>
               </div>
             </div>
@@ -235,7 +235,7 @@ path = rootModule.relativePathTo(module)
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">isEnumLike</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>): unknown<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl#L40-L50">Source</a></div>
+                <div class="member-signature"><span class="name-decl">isEnumLike</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>): unknown<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl#L40-L50">Source</a></div>
               </div>
             </div>
           </li>
@@ -247,7 +247,7 @@ path = rootModule.relativePathTo(module)
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">getSwiftModuleName</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>): <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl#L53-L56">Source</a></div>
+                <div class="member-signature"><span class="name-decl">getSwiftModuleName</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>): <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl#L53-L56">Source</a></div>
               </div>
             </div>
           </li>
@@ -259,7 +259,7 @@ path = rootModule.relativePathTo(module)
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">gatherEnums</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>&gt;): <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="../internal/SwiftMapping/index.html" class="name-ref">SwiftMapping</a>&gt;<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl#L58-L67">Source</a></div>
+                <div class="member-signature"><span class="name-decl">gatherEnums</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>&gt;): <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="../internal/SwiftMapping/index.html" class="name-ref">SwiftMapping</a>&gt;<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl#L58-L67">Source</a></div>
               </div>
             </div>
           </li>
@@ -271,7 +271,7 @@ path = rootModule.relativePathTo(module)
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">gatherTypeAliases</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>&gt;): <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/index.html#Mixin" class="name-ref">Mixin</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="../internal/SwiftMapping/index.html" class="name-ref">SwiftMapping</a>&gt;&gt;<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl#L69-L78">Source</a></div>
+                <div class="member-signature"><span class="name-decl">gatherTypeAliases</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>&gt;): <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/index.html#Mixin" class="name-ref">Mixin</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="../internal/SwiftMapping/index.html" class="name-ref">SwiftMapping</a>&gt;&gt;<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl#L69-L78">Source</a></div>
               </div>
             </div>
           </li>
@@ -283,7 +283,7 @@ path = rootModule.relativePathTo(module)
                 <div class="member-modifiers">function </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><span class="name-decl">gatherClasses</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>&gt;): <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/index.html#Mixin" class="name-ref">Mixin</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="../internal/SwiftMapping/index.html" class="name-ref">SwiftMapping</a>&gt;&gt;<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl#L80-L89">Source</a></div>
+                <div class="member-signature"><span class="name-decl">gatherClasses</span>(<span class="param1">decl</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/TypeDeclaration.html" class="name-ref">TypeDeclaration</a>&gt;): <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/index.html#Mixin" class="name-ref">Mixin</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/base/List.html" class="name-ref">List</a>&lt;<a href="../internal/SwiftMapping/index.html" class="name-ref">SwiftMapping</a>&gt;&gt;<a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl#L80-L89">Source</a></div>
               </div>
             </div>
           </li>
@@ -300,7 +300,7 @@ path = rootModule.relativePathTo(module)
                 <div class="member-modifiers">typealias </div>
               </div>
               <div class="member-main">
-                <div class="member-signature"><a href="index.html#EnumMember" class="name-decl">EnumMember</a> = <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/DeclaredType.html" class="name-ref">DeclaredType</a>|<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/StringLiteralType.html" class="name-ref">StringLiteralType</a>|<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/NullableType.html" class="name-ref">NullableType</a>|<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/NothingType.html" class="name-ref">NothingType</a><a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.10.0/codegen/src/Generator.pkl#L36-L37">Source</a></div>
+                <div class="member-signature"><a href="index.html#EnumMember" class="name-decl">EnumMember</a> = <a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/DeclaredType.html" class="name-ref">DeclaredType</a>|<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/StringLiteralType.html" class="name-ref">StringLiteralType</a>|<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/NullableType.html" class="name-ref">NullableType</a>|<a href="https://pkl-lang.org/package-docs/pkl/0.33.1/reflect/NothingType.html" class="name-ref">NothingType</a><a class="member-source-link" href="https://github.com/apple/pkl-swift/blob/0.11.0/codegen/src/Generator.pkl#L36-L37">Source</a></div>
               </div>
             </div>
           </li>

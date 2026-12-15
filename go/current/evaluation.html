@@ -99,7 +99,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="go" data-version="0.14.0">
+<div class="nav-container" data-component="go" data-version="0.15.0">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -132,7 +132,7 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Pkl Go Bindings</span>
-    <span class="version">0.14</span>
+    <span class="version">0.15</span>
   </div>
   <ul class="components">
     <li class="component">
@@ -232,7 +232,10 @@
       <div class="title"><a href="index.html">Pkl Go Bindings</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="index.html">0.14</a>
+          <a href="index.html">0.15</a>
+        </li>
+        <li class="version">
+          <a href="../0.14/index.html">0.14</a>
         </li>
         <li class="version">
           <a href="../0.13/index.html">0.13</a>
@@ -401,9 +404,10 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.14</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.15</button>
   <div class="version-menu">
-    <a class="version is-current" href="evaluation.html">0.14</a>
+    <a class="version is-current" href="evaluation.html">0.15</a>
+    <a class="version" href="../0.14/evaluation.html">0.14</a>
     <a class="version" href="../0.13/evaluation.html">0.13</a>
     <a class="version" href="../0.12/evaluation.html">0.12</a>
     <a class="version" href="../0.11/evaluation.html">0.11</a>
@@ -415,7 +419,7 @@
     <a class="version" href="../0.5/evaluation.html">0.5</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-go/edit/release/0.14/docs/modules/ROOT/pages/evaluation.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl-go/edit/release/0.15/docs/modules/ROOT/pages/evaluation.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -429,8 +433,65 @@
 <p>pkl-go provides a rich API for evaluating Pkl files in Go via <a href="https://pkg.go.dev/github.com/apple/pkl-go/pkl#Evaluator"><code>pkl.Evaluator</code></a>. It can be configured with <a href="#custom-readers">custom readers</a>, have its own security settings, control
 external property inputs, and more.</p>
 </div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="binding-to-pkl"><a class="anchor" href="#binding-to-pkl"></a><a class="link" href="#binding-to-pkl">Binding to Pkl</a></h2>
+<div class="sectionbody">
 <div class="paragraph">
-<p>Evaluation occurs by spawning the <code>pkl</code> cli as a child process, and communicates via message passing.</p>
+<p>There are two ways to bind to Pkl.</p>
+</div>
+<div class="sect2">
+<h3 id="spawning-a-child-process"><a class="anchor" href="#spawning-a-child-process"></a><a class="link" href="#spawning-a-child-process">Spawning a child process</a></h3>
+<div class="paragraph">
+<p>pkl-go can call into Pkl by spawning the <code>pkl</code> CLI as a child process.
+This binding mode requires that the CLI be available on the machine&#8217;s <code>PATH</code>.</p>
+</div>
+<div class="paragraph">
+<p>This is the default binding for pkl-go.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="calling-into-libpkl"><a class="anchor" href="#calling-into-libpkl"></a><a class="link" href="#calling-into-libpkl">Calling into <code>libpkl</code></a></h3>
+<div class="paragraph">
+<p>pkl-go can call into Pkl&#8217;s C library, <a href="https://pkl-lang.org/main/current/libpkl/index.html">libpkl</a>.
+This means that Go applications call into Pkl as an in-process method call.
+This also means that your application must be built using CGO.</p>
+</div>
+<div class="paragraph">
+<p>When linking to libpkl, it is possible to link either to the static library, or the dynamic library.</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Linking to the static library means that libpkl will be copied into your final executable, so that your executable can be used standalone without a system dependency.
+However, this affects the binary size of your executable (libpkl is about 100MB).</p>
+</li>
+<li>
+<p>Linking to the dynamic library means that libpkl must be installed on the host machine that runs your executable.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>To build against libpkl, your Go application should include build tag <code>libpkl</code>, and build with CGO.</p>
+</div>
+<div class="paragraph">
+<p>Example:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">CGO_ENABLED=1 go build main.go -tags libpkl</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>By default, this links to the shared library.
+To link to the static library, add tag <code>libpkl_static</code>:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">CGO_ENABLED=1 go build main.go -tags libpkl,libpkl_static</code></pre>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -451,13 +512,12 @@ external property inputs, and more.</p>
 </ol>
 </div>
 <div class="paragraph">
-<p>These two constructors are distinguished by how they manage the lifecycle of the underlying <code>pkl</code> child process.
-<code>pkl.NewEvaluator</code> will spawn a child process per-evaluator, whereas <code>pkl.EvaluatorManager.NewEvalutor</code> will spawn a
-child process for the lifetime of the evaluator manager.</p>
+<p>These two constructors are distinguished by how they manage the lifecycle of the underlying executor<sup class="footnote" id="_footnote_executor">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup>.
+<code>pkl.NewEvaluator</code> will spawn an executor per-evaluator, whereas <code>pkl.EvaluatorManager.NewEvalutor</code> will spawn an executor for the lifetime of the evaluator manager.</p>
 </div>
 <div class="paragraph">
-<p>For most use-cases, it is sufficient to use the <code>pkl.NewEvaluator</code> constructor. If multiple evaluators are desired,
-for example, to maintain separate caches or to have different settings, the evaluator manager should be used.</p>
+<p>For most use-cases, it is sufficient to use the <code>pkl.NewEvaluator</code> constructor.
+If multiple evaluators are desired, for example, to maintain separate caches or to have different settings, the evaluator manager should be used.</p>
 </div>
 </div>
 </div>
@@ -698,6 +758,12 @@ a reader may be registered to resolve the Pkl expression <code>read("secret:FOO"
 <div class="paragraph">
 <p>If a resource matches a scheme identified by a custom reader, its <code>Read()</code> method will be called to retrieve the contents.</p>
 </div>
+</div>
+</div>
+<div id="footnotes">
+<hr>
+<div class="footnote" id="_footnotedef_1">
+<a href="#_footnoteref_1">1</a>. When binding to Pkl as a child process, an "executor" is a child process instance. When binding to libpkl, an "executor" is a thread.
 </div>
 </div>
 <nav class="pagination">

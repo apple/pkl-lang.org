@@ -98,7 +98,7 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="go" data-version="0.14.0">
+<div class="nav-container" data-component="go" data-version="0.15.0">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
@@ -131,7 +131,7 @@
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
     <span class="title">Pkl Go Bindings</span>
-    <span class="version">0.14</span>
+    <span class="version">0.15</span>
   </div>
   <ul class="components">
     <li class="component">
@@ -231,7 +231,10 @@
       <div class="title"><a href="index.html">Pkl Go Bindings</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="index.html">0.14</a>
+          <a href="index.html">0.15</a>
+        </li>
+        <li class="version">
+          <a href="../0.14/index.html">0.14</a>
         </li>
         <li class="version">
           <a href="../0.13/index.html">0.13</a>
@@ -400,9 +403,10 @@
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">0.14</button>
+  <button class="version-menu-toggle" title="Show other versions of page">0.15</button>
   <div class="version-menu">
-    <a class="version is-current" href="CHANGELOG.html">0.14</a>
+    <a class="version is-current" href="CHANGELOG.html">0.15</a>
+    <a class="version" href="../0.14/CHANGELOG.html">0.14</a>
     <a class="version" href="../0.13/CHANGELOG.html">0.13</a>
     <a class="version" href="../0.12/CHANGELOG.html">0.12</a>
     <a class="version" href="../0.11/CHANGELOG.html">0.11</a>
@@ -414,7 +418,7 @@
     <a class="version" href="../0.5/CHANGELOG.html">0.5</a>
   </div>
 </div>
-<div class="edit-this-page"><a href="https://github.com/apple/pkl-go/edit/release/0.14/docs/modules/ROOT/pages/CHANGELOG.adoc">Edit this Page</a></div>
+<div class="edit-this-page"><a href="https://github.com/apple/pkl-go/edit/release/0.15/docs/modules/ROOT/pages/CHANGELOG.adoc">Edit this Page</a></div>
 </div>
   <div class="content">
 <aside class="toc sidebar" data-title="Page Contents" data-levels="2">
@@ -423,10 +427,165 @@
 <article class="doc">
 <h1 class="page">Changelog</h1>
 <div class="sect1">
-<h2 id="release-0.14.0"><a class="anchor" href="#release-0.14.0"></a><a class="link" href="#release-0.14.0">0.14.0 (2026-07-09)</a></h2>
+<h2 id="release-0.15.0"><a class="anchor" href="#release-0.15.0"></a><a class="link" href="#release-0.15.0">0.15.0 (2026-12-15)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
 <h3 id="additions"><a class="anchor" href="#additions"></a><a class="link" href="#additions">Additions</a></h3>
+<div class="ulist">
+<ul>
+<li>
+<p>Support for Pkl 0.32+ external reader property <code>workingDir</code> (<a href="https://github.com/apple/pkl-go/pull/256">#256</a>, <a href="https://github.com/apple/pkl-go/pull/276">#276</a>).</p>
+</li>
+<li>
+<p>Add fields for <code>ref.Access</code>: <code>isProperty</code>, <code>isSubscript</code> (<a href="https://github.com/apple/pkl-go/pull/257">#257</a>).</p>
+</li>
+<li>
+<p>Add the ability to bind to libpkl, Pkl&#8217;s C library (<a href="https://github.com/apple/pkl-go/pull/264">#264</a>).</p>
+<div class="paragraph">
+<p>To bind to libpkl instead of shelling out to a child process, use the <code>libpkl</code> build tag. Additionally, add the <code>libpkl_static</code> build tag to bind statically bind to libpkl.</p>
+</div>
+</li>
+<li>
+<p>Add support for <code>ExternalReader.WorkingDir</code> (<a href="https://github.com/apple/pkl-go/pull/256">#256</a>, <a href="https://github.com/apple/pkl-go/pull/304">#304</a>)</p>
+</li>
+<li>
+<p>Add support for <code>pkl:net#Url</code> (<a href="https://github.com/apple/pkl-go/pull/273">#273</a>).</p>
+</li>
+<li>
+<p>Add timeout to evaluator options (<a href="https://github.com/apple/pkl-go/pull/292">#292</a>).</p>
+</li>
+<li>
+<p>Add the ability to decode into a Go duration (<a href="https://github.com/apple/pkl-go/pull/295">#295</a>).</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="fixes"><a class="anchor" href="#fixes"></a><a class="link" href="#fixes">Fixes</a></h3>
+<div class="ulist">
+<ul>
+<li>
+<p>Correct value conversion in decoder logic (<a href="https://github.com/apple/pkl-go/pull/227">#227</a>).</p>
+</li>
+<li>
+<p>Reject non-absolute file URLs in <code>NewProjectEvaluator</code> (<a href="https://github.com/apple/pkl-go/pull/258">#258</a>).</p>
+</li>
+<li>
+<p>Prevent evaluator dispatcher deadlocks (<a href="https://github.com/apple/pkl-go/pull/265">#265</a>).</p>
+</li>
+<li>
+<p>Fix project loading on evaluator startup failure (<a href="https://github.com/apple/pkl-go/pull/268">#268</a>).</p>
+</li>
+<li>
+<p>Eliminate possible collisions during message passing (<a href="https://github.com/apple/pkl-go/pull/272">#272</a>).</p>
+</li>
+<li>
+<p>Fix semver precedence of numeric prerelease ids (<a href="https://github.com/apple/pkl-go/pull/274">#274</a>).</p>
+</li>
+<li>
+<p>Decode Pkl <code>Bytes</code> into interface values (<a href="https://github.com/apple/pkl-go/pull/277">#277</a>).</p>
+</li>
+<li>
+<p>Eliminate superfluous spawning of child processes when using <code>NewProjectEvaluator</code> (<a href="https://github.com/apple/pkl-go/pull/280">#280</a>, <a href="https://github.com/apple/pkl-go/pull/293">#293</a>).</p>
+</li>
+<li>
+<p>Fix possible panic when decoding to named types (<a href="https://github.com/apple/pkl-go/pull/283">#283</a>).</p>
+</li>
+<li>
+<p>Route decoding warnings through evaluator logger (<a href="https://github.com/apple/pkl-go/pull/284">#284</a>).</p>
+</li>
+<li>
+<p>Fix possible runtime panic when using <code>WithHttpHeaders</code> (<a href="https://github.com/apple/pkl-go/pull/285">#285</a>).</p>
+</li>
+<li>
+<p>Skip unexported struct fields when decoding (<a href="https://github.com/apple/pkl-go/pull/288">#288</a>).</p>
+</li>
+<li>
+<p>Apply project modulePath and timeout settings (<a href="https://github.com/apple/pkl-go/pull/294">#294</a>).</p>
+</li>
+<li>
+<p>Round <code>GoDuration</code> to the nearest nanosecond (<a href="https://github.com/apple/pkl-go/pull/296">#296</a>).</p>
+</li>
+<li>
+<p>Give all <code>DataSizeUnit</code> constants their type (<a href="https://github.com/apple/pkl-go/pull/297">#297</a>).</p>
+</li>
+<li>
+<p>Escape URIs read by the code generator (<a href="https://github.com/apple/pkl-go/pull/298">#298</a>).</p>
+</li>
+<li>
+<p>Don&#8217;t panic when a value doesn&#8217;t fit the Go type (<a href="https://github.com/apple/pkl-go/pull/299">#299</a>).</p>
+</li>
+<li>
+<p>Copy the headers passed to <code>WithHttpHeaders</code> (<a href="https://github.com/apple/pkl-go/pull/300">#300</a>).</p>
+</li>
+<li>
+<p>Provide better error message when decoding object type fails (<a href="https://github.com/apple/pkl-go/pull/303">#303</a>).</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="contributors"><a class="anchor" href="#contributors"></a><a class="link" href="#contributors">Contributors ❤️</a></h3>
+<div class="paragraph">
+<p>Thank you to all the contributors for this release!</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="https://github.com/0z5a">@0z5a</a></p>
+</li>
+<li>
+<p><a href="https://github.com/ATKasem">@ATKasem</a></p>
+</li>
+<li>
+<p><a href="https://github.com/bioball">@bioball</a></p>
+</li>
+<li>
+<p><a href="https://github.com/chrismatix">@chrismatix</a></p>
+</li>
+<li>
+<p><a href="https://github.com/Fire162">@Fire162</a></p>
+</li>
+<li>
+<p><a href="https://github.com/HT154">@HT154</a></p>
+</li>
+<li>
+<p><a href="https://github.com/kasugamirai">@kasugamirai</a></p>
+</li>
+<li>
+<p><a href="https://github.com/Manishram-ai">@Manishram-ai</a></p>
+</li>
+<li>
+<p><a href="https://github.com/Pranjulcr7">@Pranjulcr7</a></p>
+</li>
+<li>
+<p><a href="https://github.com/protonnegativo">@protonnegativo</a></p>
+</li>
+<li>
+<p><a href="https://github.com/Shreesh-Sree">@Shreesh-Sree</a></p>
+</li>
+<li>
+<p><a href="https://github.com/stackoverflow">@stackoverflow</a></p>
+</li>
+<li>
+<p><a href="https://github.com/stoned">@stoned</a></p>
+</li>
+<li>
+<p><a href="https://github.com/unknownhackerworld">@unknownhackerworld</a></p>
+</li>
+<li>
+<p><a href="https://github.com/vishalhabib99">@vishalhabib99</a></p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="release-0.14.0"><a class="anchor" href="#release-0.14.0"></a><a class="link" href="#release-0.14.0">0.14.0 (2026-07-09)</a></h2>
+<div class="sectionbody">
+<div class="sect2">
+<h3 id="additions-2"><a class="anchor" href="#additions-2"></a><a class="link" href="#additions-2">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -442,7 +601,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes"><a class="anchor" href="#fixes"></a><a class="link" href="#fixes">Fixes</a></h3>
+<h3 id="fixes-2"><a class="anchor" href="#fixes-2"></a><a class="link" href="#fixes-2">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -493,7 +652,10 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors"><a class="anchor" href="#contributors"></a><a class="link" href="#contributors">Contributors ❤️</a></h3>
+<h3 id="contributors-2"><a class="anchor" href="#contributors-2"></a><a class="link" href="#contributors-2">Contributors ❤️</a></h3>
+<div class="paragraph">
+<p>Thank you to all the contributors for this release!</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
@@ -520,7 +682,7 @@
 <h2 id="release-0.13.2"><a class="anchor" href="#release-0.13.2"></a><a class="link" href="#release-0.13.2">0.13.2 (2026-03-03)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-2"><a class="anchor" href="#fixes-2"></a><a class="link" href="#fixes-2">Fixes</a></h3>
+<h3 id="fixes-3"><a class="anchor" href="#fixes-3"></a><a class="link" href="#fixes-3">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -530,7 +692,7 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-2"><a class="anchor" href="#contributors-2"></a><a class="link" href="#contributors-2">Contributors ❤️</a></h3>
+<h3 id="contributors-3"><a class="anchor" href="#contributors-3"></a><a class="link" href="#contributors-3">Contributors ❤️</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -545,7 +707,7 @@
 <h2 id="release-0.13.1"><a class="anchor" href="#release-0.13.1"></a><a class="link" href="#release-0.13.1">0.13.1 (2026-02-27)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-3"><a class="anchor" href="#fixes-3"></a><a class="link" href="#fixes-3">Fixes</a></h3>
+<h3 id="fixes-4"><a class="anchor" href="#fixes-4"></a><a class="link" href="#fixes-4">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -555,7 +717,10 @@
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-3"><a class="anchor" href="#contributors-3"></a><a class="link" href="#contributors-3">Contributors ❤️</a></h3>
+<h3 id="contributors-4"><a class="anchor" href="#contributors-4"></a><a class="link" href="#contributors-4">Contributors ❤️</a></h3>
+<div class="paragraph">
+<p>Thank you to all the contributors for this release!</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
@@ -620,7 +785,7 @@ pkl-go now requires Go 1.24.
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-4"><a class="anchor" href="#fixes-4"></a><a class="link" href="#fixes-4">Fixes</a></h3>
+<h3 id="fixes-5"><a class="anchor" href="#fixes-5"></a><a class="link" href="#fixes-5">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -633,7 +798,10 @@ pkl-go now requires Go 1.24.
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-4"><a class="anchor" href="#contributors-4"></a><a class="link" href="#contributors-4">Contributors ❤️</a></h3>
+<h3 id="contributors-5"><a class="anchor" href="#contributors-5"></a><a class="link" href="#contributors-5">Contributors ❤️</a></h3>
+<div class="paragraph">
+<p>Thank you to all the contributors for this release!</p>
+</div>
 <div class="ulist">
 <ul>
 <li>
@@ -651,7 +819,7 @@ pkl-go now requires Go 1.24.
 <h2 id="release-0.12.1"><a class="anchor" href="#release-0.12.1"></a><a class="link" href="#release-0.12.1">0.12.1 (2025-11-10)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-5"><a class="anchor" href="#fixes-5"></a><a class="link" href="#fixes-5">Fixes</a></h3>
+<h3 id="fixes-6"><a class="anchor" href="#fixes-6"></a><a class="link" href="#fixes-6">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -664,7 +832,7 @@ pkl-go now requires Go 1.24.
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-5"><a class="anchor" href="#contributors-5"></a><a class="link" href="#contributors-5">Contributors ❤️</a></h3>
+<h3 id="contributors-6"><a class="anchor" href="#contributors-6"></a><a class="link" href="#contributors-6">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -682,7 +850,7 @@ pkl-go now requires Go 1.24.
 <h2 id="release-0.12.0"><a class="anchor" href="#release-0.12.0"></a><a class="link" href="#release-0.12.0">0.12.0 (2025-11-05)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-2"><a class="anchor" href="#additions-2"></a><a class="link" href="#additions-2">Additions</a></h3>
+<h3 id="additions-3"><a class="anchor" href="#additions-3"></a><a class="link" href="#additions-3">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -744,7 +912,7 @@ pkl-go now requires Go 1.24.
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-6"><a class="anchor" href="#fixes-6"></a><a class="link" href="#fixes-6">Fixes</a></h3>
+<h3 id="fixes-7"><a class="anchor" href="#fixes-7"></a><a class="link" href="#fixes-7">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -763,7 +931,7 @@ pkl-go now requires Go 1.24.
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-6"><a class="anchor" href="#contributors-6"></a><a class="link" href="#contributors-6">Contributors ❤️</a></h3>
+<h3 id="contributors-7"><a class="anchor" href="#contributors-7"></a><a class="link" href="#contributors-7">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -787,7 +955,7 @@ pkl-go now requires Go 1.24.
 <h2 id="release-0.11.1"><a class="anchor" href="#release-0.11.1"></a><a class="link" href="#release-0.11.1">0.11.1 (2025-08-11)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-7"><a class="anchor" href="#fixes-7"></a><a class="link" href="#fixes-7">Fixes</a></h3>
+<h3 id="fixes-8"><a class="anchor" href="#fixes-8"></a><a class="link" href="#fixes-8">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -797,7 +965,7 @@ pkl-go now requires Go 1.24.
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-7"><a class="anchor" href="#contributors-7"></a><a class="link" href="#contributors-7">Contributors ❤️</a></h3>
+<h3 id="contributors-8"><a class="anchor" href="#contributors-8"></a><a class="link" href="#contributors-8">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -818,7 +986,7 @@ pkl-go now requires Go 1.24.
 <h2 id="release-0.11.0"><a class="anchor" href="#release-0.11.0"></a><a class="link" href="#release-0.11.0">0.11.0 (2025-07-28)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-3"><a class="anchor" href="#additions-3"></a><a class="link" href="#additions-3">Additions</a></h3>
+<h3 id="additions-4"><a class="anchor" href="#additions-4"></a><a class="link" href="#additions-4">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -869,7 +1037,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-8"><a class="anchor" href="#fixes-8"></a><a class="link" href="#fixes-8">Fixes</a></h3>
+<h3 id="fixes-9"><a class="anchor" href="#fixes-9"></a><a class="link" href="#fixes-9">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -902,7 +1070,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-8"><a class="anchor" href="#contributors-8"></a><a class="link" href="#contributors-8">Contributors ❤️</a></h3>
+<h3 id="contributors-9"><a class="anchor" href="#contributors-9"></a><a class="link" href="#contributors-9">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -935,7 +1103,7 @@ To address this, all object types are generated as their plain type, without poi
 <h2 id="release-0.10.0"><a class="anchor" href="#release-0.10.0"></a><a class="link" href="#release-0.10.0">0.10.0 (2025-04-03)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-4"><a class="anchor" href="#additions-4"></a><a class="link" href="#additions-4">Additions</a></h3>
+<h3 id="additions-5"><a class="anchor" href="#additions-5"></a><a class="link" href="#additions-5">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -971,7 +1139,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-9"><a class="anchor" href="#fixes-9"></a><a class="link" href="#fixes-9">Fixes</a></h3>
+<h3 id="fixes-10"><a class="anchor" href="#fixes-10"></a><a class="link" href="#fixes-10">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -981,7 +1149,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-9"><a class="anchor" href="#contributors-9"></a><a class="link" href="#contributors-9">Contributors ❤️</a></h3>
+<h3 id="contributors-10"><a class="anchor" href="#contributors-10"></a><a class="link" href="#contributors-10">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -1008,7 +1176,7 @@ To address this, all object types are generated as their plain type, without poi
 <h2 id="release-0.9.0"><a class="anchor" href="#release-0.9.0"></a><a class="link" href="#release-0.9.0">0.9.0 (2024-12-18)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-5"><a class="anchor" href="#additions-5"></a><a class="link" href="#additions-5">Additions</a></h3>
+<h3 id="additions-6"><a class="anchor" href="#additions-6"></a><a class="link" href="#additions-6">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1031,7 +1199,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-10"><a class="anchor" href="#fixes-10"></a><a class="link" href="#fixes-10">Fixes</a></h3>
+<h3 id="fixes-11"><a class="anchor" href="#fixes-11"></a><a class="link" href="#fixes-11">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1041,7 +1209,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-10"><a class="anchor" href="#contributors-10"></a><a class="link" href="#contributors-10">Contributors ❤️</a></h3>
+<h3 id="contributors-11"><a class="anchor" href="#contributors-11"></a><a class="link" href="#contributors-11">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -1065,7 +1233,7 @@ To address this, all object types are generated as their plain type, without poi
 <h2 id="release-0.8.1"><a class="anchor" href="#release-0.8.1"></a><a class="link" href="#release-0.8.1">0.8.1 (2024-10-10)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-11"><a class="anchor" href="#fixes-11"></a><a class="link" href="#fixes-11">Fixes</a></h3>
+<h3 id="fixes-12"><a class="anchor" href="#fixes-12"></a><a class="link" href="#fixes-12">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1085,7 +1253,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-11"><a class="anchor" href="#contributors-11"></a><a class="link" href="#contributors-11">Contributors ❤️</a></h3>
+<h3 id="contributors-12"><a class="anchor" href="#contributors-12"></a><a class="link" href="#contributors-12">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -1109,7 +1277,7 @@ To address this, all object types are generated as their plain type, without poi
 <h2 id="release-0.8.0"><a class="anchor" href="#release-0.8.0"></a><a class="link" href="#release-0.8.0">0.8.0 (2024-07-04)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-6"><a class="anchor" href="#additions-6"></a><a class="link" href="#additions-6">Additions</a></h3>
+<h3 id="additions-7"><a class="anchor" href="#additions-7"></a><a class="link" href="#additions-7">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1119,7 +1287,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-12"><a class="anchor" href="#fixes-12"></a><a class="link" href="#fixes-12">Fixes</a></h3>
+<h3 id="fixes-13"><a class="anchor" href="#fixes-13"></a><a class="link" href="#fixes-13">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1161,7 +1329,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-12"><a class="anchor" href="#contributors-12"></a><a class="link" href="#contributors-12">Contributors ❤️</a></h3>
+<h3 id="contributors-13"><a class="anchor" href="#contributors-13"></a><a class="link" href="#contributors-13">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -1188,7 +1356,7 @@ To address this, all object types are generated as their plain type, without poi
 <h2 id="release-0.7.0"><a class="anchor" href="#release-0.7.0"></a><a class="link" href="#release-0.7.0">0.7.0 (2024-06-06)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-7"><a class="anchor" href="#additions-7"></a><a class="link" href="#additions-7">Additions</a></h3>
+<h3 id="additions-8"><a class="anchor" href="#additions-8"></a><a class="link" href="#additions-8">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1208,7 +1376,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="fixes-13"><a class="anchor" href="#fixes-13"></a><a class="link" href="#fixes-13">Fixes</a></h3>
+<h3 id="fixes-14"><a class="anchor" href="#fixes-14"></a><a class="link" href="#fixes-14">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1259,7 +1427,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-13"><a class="anchor" href="#contributors-13"></a><a class="link" href="#contributors-13">Contributors ❤️</a></h3>
+<h3 id="contributors-14"><a class="anchor" href="#contributors-14"></a><a class="link" href="#contributors-14">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -1295,7 +1463,7 @@ To address this, all object types are generated as their plain type, without poi
 <h2 id="release-0.6.0"><a class="anchor" href="#release-0.6.0"></a><a class="link" href="#release-0.6.0">0.6.0 (2024-03-11)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="additions-8"><a class="anchor" href="#additions-8"></a><a class="link" href="#additions-8">Additions</a></h3>
+<h3 id="additions-9"><a class="anchor" href="#additions-9"></a><a class="link" href="#additions-9">Additions</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1335,7 +1503,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-14"><a class="anchor" href="#contributors-14"></a><a class="link" href="#contributors-14">Contributors ❤️</a></h3>
+<h3 id="contributors-15"><a class="anchor" href="#contributors-15"></a><a class="link" href="#contributors-15">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -1359,7 +1527,7 @@ To address this, all object types are generated as their plain type, without poi
 <h2 id="release-0.5.3"><a class="anchor" href="#release-0.5.3"></a><a class="link" href="#release-0.5.3">0.5.3 (2024-02-09)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-14"><a class="anchor" href="#fixes-14"></a><a class="link" href="#fixes-14">Fixes</a></h3>
+<h3 id="fixes-15"><a class="anchor" href="#fixes-15"></a><a class="link" href="#fixes-15">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1374,7 +1542,7 @@ To address this, all object types are generated as their plain type, without poi
 <h2 id="release-0.5.2"><a class="anchor" href="#release-0.5.2"></a><a class="link" href="#release-0.5.2">0.5.2 (2024-02-08)</a></h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="fixes-15"><a class="anchor" href="#fixes-15"></a><a class="link" href="#fixes-15">Fixes</a></h3>
+<h3 id="fixes-16"><a class="anchor" href="#fixes-16"></a><a class="link" href="#fixes-16">Fixes</a></h3>
 <div class="ulist">
 <ul>
 <li>
@@ -1390,7 +1558,7 @@ To address this, all object types are generated as their plain type, without poi
 </div>
 </div>
 <div class="sect2">
-<h3 id="contributors-15"><a class="anchor" href="#contributors-15"></a><a class="link" href="#contributors-15">Contributors ❤️</a></h3>
+<h3 id="contributors-16"><a class="anchor" href="#contributors-16"></a><a class="link" href="#contributors-16">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>
@@ -1418,7 +1586,7 @@ To address this, all object types are generated as their plain type, without poi
 </ul>
 </div>
 <div class="sect2">
-<h3 id="contributors-16"><a class="anchor" href="#contributors-16"></a><a class="link" href="#contributors-16">Contributors ❤️</a></h3>
+<h3 id="contributors-17"><a class="anchor" href="#contributors-17"></a><a class="link" href="#contributors-17">Contributors ❤️</a></h3>
 <div class="paragraph">
 <p>Thank you to all the contributors for this release!</p>
 </div>

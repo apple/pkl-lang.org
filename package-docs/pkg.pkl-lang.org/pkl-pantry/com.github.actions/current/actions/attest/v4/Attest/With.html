@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <title>With (pkg.pkl-lang.org/pkl-pantry/com.github.actions:1.10.0) • Packages</title>
+    <script src="../../../../../../../../scripts/pkldoc.js" defer="defer"></script>
+    <script type="module">
+      import perPackageData from "../../../../../../../../data/pkg.pkl-lang.org/pkl-pantry/com.github.actions/_/actions/attest/v4/Attest/With.json" with { type: "json" }
+      import perPackageVersionData from "../../../../../../../../data/pkg.pkl-lang.org/pkl-pantry/com.github.actions/1.10.0/actions/attest/v4/Attest/With.json" with { type: "json" }
+
+      runtimeData.knownVersions(perPackageData.knownVersions, "1.10.0");
+      runtimeData.knownUsagesOrSubtypes("known-subtypes", perPackageVersionData.knownSubtypes);
+      runtimeData.knownUsagesOrSubtypes("known-usages", perPackageVersionData.knownUsages);
+            </script>
+    <script src="../../../../../../../../scripts/scroll-into-view.min.js" defer="defer"></script>
+    <link href="../../../../../../../../styles/pkldoc.css" media="screen" type="text/css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="../../../../../../../../images/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../../../../../../../images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../../../../../../images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../../../../../../images/favicon-16x16.png">
+  </head>
+  <body onload="onLoad()">
+    <header>
+      <div id="doc-title"><a href="../../../../../../../../index.html">Packages</a></div>
+      <div id="search"><label for="search-input"><i id="search-icon" class="material-icons">search</i></label><input id="search-input" type="search" placeholder="Click or press 'S' to search this package" autocomplete="off" data-package-name="pkg.pkl-lang.org/pkl-pantry/com.github.actions" data-package-version="1.10.0" data-package-url-prefix="../../../../" data-module-name="com.github.actions.actions.attest.v4.Attest" data-class-name="With" data-root-url-prefix="../../../../../../../../"></div>
+    </header>
+    <main><a class="declaration-parent-link" href="../../../../../../../../index.html">Packages</a> &gt; <a class="declaration-parent-link" href="../../../../index.html">pkg.pkl-lang.org/pkl-pantry/com.github.actions</a> &gt; <a class="declaration-parent-link" href="index.html">com.github.actions.actions.attest.v4.Attest</a>
+      <h1 id="declaration-title">With<span id="declaration-version">1.10.0</span></h1>
+      <ul class="member-group-links">
+        <li><a href="#_properties">Properties</a></li>
+        <li><a href="#_methods">Methods</a></li>
+      </ul>
+      <div id="_overview" class="anchor"> </div>
+      <div id="_declaration" class="member">
+        <div class="member-signature">class <span class="name-decl">With</span></div>
+        <dl class="member-info">
+          <dt class="runtime-data hidden">Known subtypes in package:</dt>
+          <dd id="known-subtypes" class="runtime-data hidden"></dd>
+          <dt class="runtime-data hidden">Known usages in package:</dt>
+          <dd id="known-usages" class="runtime-data hidden"></dd>
+          <dt class="runtime-data hidden">All versions:</dt>
+          <dd id="known-versions" class="runtime-data hidden"></dd>
+        </dl>
+      </div>
+      <div class="member-group">
+        <div id="_properties" class="anchor"> </div>
+        <h2 class="member-group-title">Properties</h2>
+        <ul>
+          <li>
+            <div id="subject-path-list" class="anchor"> </div>
+            <div class="member hidden-member"><a class="member-selflink material-icons" href="#subject-path-list">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">hidden </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`subject-path-list`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Listing.html" class="name-ref">Listing</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>&gt;?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L29-29">Source</a></div>
+                <div class="doc-comment"><p>Path to the artifact serving as the subject of the attestation. At most one of &quot;subject-path&quot;, &quot;subject-digest&quot;, or &quot;subject-checksums&quot; may be provided. May contain a glob pattern or list of paths (total subject count cannot exceed 1024). If none of these inputs are provided, subjects are discovered from the runner-provided $GITHUB_ARTIFACTS_LIST environment variable.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="subject-path" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#subject-path">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`subject-path`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L34-34">Source</a></div>
+                <div class="doc-comment"><p>Path to the artifact serving as the subject of the attestation. At most one of &quot;subject-path&quot;, &quot;subject-digest&quot;, or &quot;subject-checksums&quot; may be provided. May contain a glob pattern or list of paths (total subject count cannot exceed 1024). If none of these inputs are provided, subjects are discovered from the runner-provided $GITHUB_ARTIFACTS_LIST environment variable.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>To set as a <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Listing.html"><code>Listing</code></a>, use <a href="not_found"><code>subject-path-list</code></a>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="subject-digest" class="anchor"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#subject-digest">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`subject-digest`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L37-37">Source</a></div>
+                <div class="doc-comment"><p>Digest of the subject for the attestation. Must be in the form &quot;algorithm:hex_digest&quot; (e.g. &quot;sha256:abc123...&quot;). At most one of &quot;subject-path&quot;, &quot;subject-digest&quot;, or &quot;subject-checksums&quot; may be provided. If none are provided, subjects are discovered from $GITHUB_ARTIFACTS_LIST.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="subject-name" class="anchor"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#subject-name">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`subject-name`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L40-40">Source</a></div>
+                <div class="doc-comment"><p>Subject name as it should appear in the attestation. Required when identifying the subject with the &quot;subject-digest&quot; input.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="subject-checksums" class="anchor"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#subject-checksums">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`subject-checksums`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L43-43">Source</a></div>
+                <div class="doc-comment"><p>Path to checksums file containing digest and name of subjects for attestation. At most one of &quot;subject-path&quot;, &quot;subject-digest&quot;, or &quot;subject-checksums&quot; may be provided. If none are provided, subjects are discovered from $GITHUB_ARTIFACTS_LIST.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="subject-version" class="anchor"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#subject-version">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`subject-version`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L46-46">Source</a></div>
+                <div class="doc-comment"><p>Version of the subject for the attestation. Only used when &quot;push-to-registry&quot; and &quot;create-storage-record&quot; are both set to true.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="sbom-path" class="anchor"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#sbom-path">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`sbom-path`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L49-49">Source</a></div>
+                <div class="doc-comment"><p>Path to the JSON-formatted SBOM file (SPDX or CycloneDX) to attest. File size cannot exceed 16MB. When provided, creates an SBOM attestation. Cannot be used together with &quot;predicate-type&quot;, &quot;predicate&quot;, or &quot;predicate-path&quot;.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="predicate-type" class="anchor"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#predicate-type">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`predicate-type`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L52-52">Source</a></div>
+                <div class="doc-comment"><p>URI identifying the type of the predicate. Required when using &quot;predicate&quot; or &quot;predicate-path&quot; for custom attestations.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="predicate" class="anchor"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#predicate">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">predicate</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L55-55">Source</a></div>
+                <div class="doc-comment"><p>String containing the value for the attestation predicate. String length cannot exceed 16MB. Must supply exactly one of &quot;predicate-path&quot; or &quot;predicate&quot; when creating custom attestations.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="predicate-path" class="anchor"> </div>
+            <div class="member"><a class="member-selflink material-icons" href="#predicate-path">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`predicate-path`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L58-58">Source</a></div>
+                <div class="doc-comment"><p>Path to the file which contains the content for the attestation predicate. File size cannot exceed 16MB. Must supply exactly one of &quot;predicate-path&quot; or &quot;predicate&quot; when creating custom attestations.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="push-to-registry" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#push-to-registry">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`push-to-registry`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Boolean.html" class="name-ref">Boolean</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L63-63">Source</a></div>
+                <div class="doc-comment"><p>Whether to push the attestation to the image registry. Requires that the resolved subject is a single fully-qualified OCI image reference with a SHA-256 digest, whether specified explicitly (via any subject input) or discovered from the runner-provided artifacts list. Defaults to false.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Default if unspecified: <code>false</code></p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="create-storage-record" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#create-storage-record">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`create-storage-record`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Boolean.html" class="name-ref">Boolean</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L68-68">Source</a></div>
+                <div class="doc-comment"><p>Whether to create a storage record for the artifact. Requires that push-to-registry is set to true. Defaults to true.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Default if unspecified: <code>true</code></p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="show-summary" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#show-summary">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`show-summary`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Boolean.html" class="name-ref">Boolean</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L73-73">Source</a></div>
+                <div class="doc-comment"><p>Whether to attach a list of generated attestations to the workflow run summary page. Defaults to true.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Default if unspecified: <code>true</code></p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="github-token" class="anchor"> </div>
+            <div class="member with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#github-token">link</a>
+              <div class="member-left">
+                <div class="member-modifiers"></div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="name-decl">`github-token`</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>?<a class="member-source-link" href="https://github.com/apple/pkl-pantry/blob/com.github.actions@1.10.0/packages/com.github.actions/actions/attest/v4/Attest.pkl#L78-78">Source</a></div>
+                <div class="doc-comment"><p>The GitHub token used to make authenticated API requests.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Default if unspecified: <code>&quot;${{ github.token }}&quot;</code></p></div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="member-group">
+        <div id="_methods" class="anchor"> </div>
+        <h2 class="member-group-title">Methods<span class="toggle-inherited-members">(<span class="toggle-inherited-members-link button-link">show inherited</span>)</span></h2>
+        <ul>
+          <li>
+            <div id="getClass()" class="anchor"> </div>
+            <div class="member inherited expandable hidden collapsed"><a class="member-selflink material-icons" href="#getClass()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="context"><a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Any.html" class="name-ref">Any</a>.</span><span class="name-decl">getClass</span>(): <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Class.html" class="name-ref">Class</a>&lt;this&gt;<span class="context"> (<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.2/stdlib/base.pkl#L51-L51">Source</a></div>
+                <div class="doc-comment"><p>Returns the class of <code>this</code>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="toString()" class="anchor"> </div>
+            <div class="member inherited expandable hidden collapsed with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#toString()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="context"><a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Any.html" class="name-ref">Any</a>.</span><span class="name-decl">toString</span>(): <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a><span class="context"> (<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.2/stdlib/base.pkl#L56-L56">Source</a></div>
+                <div class="doc-comment"><p>Returns a string representation of <code>this</code>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>This method is used to convert the values of string interpolation expressions to strings.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="ifNonNull()" class="anchor"> </div>
+            <div id="ifNonNull().Result" class="anchor-param1"> </div>
+            <div id="ifNonNull().transform" class="anchor-param2"> </div>
+            <div class="member inherited expandable hidden collapsed with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#ifNonNull()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="context"><a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Any.html" class="name-ref">Any</a>.</span><span class="name-decl">ifNonNull</span>&lt;<a class="param1">Result</a>&gt;(<span class="param2">transform</span>: (this) -&gt; <a href="With.html#ifNonNull().Result" class="name-ref">Result</a>): <a href="With.html#ifNonNull().Result" class="name-ref">Result</a>?<span class="context"> (<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.2/stdlib/base.pkl#L62-L62">Source</a></div>
+                <div class="doc-comment"><p>Returns <code>this |&gt; transform</code> if <code>this</code> is non-null, and <code>null</code> otherwise.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>This method is the complement of the <code>??</code> operator and the equivalent of an <code>Option</code> type's
+<code>map</code> and <code>flatMap</code> methods.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="hasProperty()" class="anchor"> </div>
+            <div id="hasProperty().name" class="anchor-param1"> </div>
+            <div class="member inherited expandable hidden collapsed"><a class="member-selflink material-icons" href="#hasProperty()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="context"><a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Typed.html" class="name-ref">Typed</a>.</span><span class="name-decl">hasProperty</span>(<span class="param1">name</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>): <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Boolean.html" class="name-ref">Boolean</a><span class="context"> (<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.2/stdlib/base.pkl#L2020-L2020">Source</a></div>
+                <div class="doc-comment"><p>Tells if this object has a property with the given <code>name</code>.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="getProperty()" class="anchor"> </div>
+            <div id="getProperty().name" class="anchor-param1"> </div>
+            <div class="member inherited expandable hidden collapsed with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#getProperty()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="context"><a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Typed.html" class="name-ref">Typed</a>.</span><span class="name-decl">getProperty</span>(<span class="param1">name</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>): unknown<span class="context"> (<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.2/stdlib/base.pkl#L2025-L2025">Source</a></div>
+                <div class="doc-comment"><p>Returns the value of the property with the given <code>name</code>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Throws if a property with this name does not exist.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="getPropertyOrNull()" class="anchor"> </div>
+            <div id="getPropertyOrNull().name" class="anchor-param1"> </div>
+            <div class="member inherited expandable hidden collapsed with-expandable-docs"><i class="material-icons expandable-docs-icon">expand_more</i><a class="member-selflink material-icons" href="#getPropertyOrNull()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="context"><a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Typed.html" class="name-ref">Typed</a>.</span><span class="name-decl">getPropertyOrNull</span>(<span class="param1">name</span>: <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>): unknown?<span class="context"> (<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.2/stdlib/base.pkl#L2030-L2030">Source</a></div>
+                <div class="doc-comment"><p>Returns the value of the property with the given <code>name</code>.</p></div>
+                <div class="doc-comment expandable hidden collapsed"><p>Returns <code>null</code> if a property with this name does not exist.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="toDynamic()" class="anchor"> </div>
+            <div class="member inherited expandable hidden collapsed"><a class="member-selflink material-icons" href="#toDynamic()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="context"><a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Typed.html" class="name-ref">Typed</a>.</span><span class="name-decl">toDynamic</span>(): <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Dynamic.html" class="name-ref">Dynamic</a><span class="context"> (<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.2/stdlib/base.pkl#L2033-L2033">Source</a></div>
+                <div class="doc-comment"><p>Converts this object to a <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Dynamic.html"><code>Dynamic</code></a> object.</p></div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div id="toMap()" class="anchor"> </div>
+            <div class="member inherited expandable hidden collapsed"><a class="member-selflink material-icons" href="#toMap()">link</a>
+              <div class="member-left">
+                <div class="member-modifiers">function </div>
+              </div>
+              <div class="member-main">
+                <div class="member-signature"><span class="context"><a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Typed.html" class="name-ref">Typed</a>.</span><span class="name-decl">toMap</span>(): <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Map.html" class="name-ref">Map</a>&lt;<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/String.html" class="name-ref">String</a>, unknown&gt;<span class="context"> (<a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/index.html" class="name-ref">pkl.base</a>)</span><a class="member-source-link" href="https://github.com/apple/pkl/blob/0.33.2/stdlib/base.pkl#L2036-L2036">Source</a></div>
+                <div class="doc-comment"><p>Converts this object to a <a href="https://pkl-lang.org/package-docs/pkl/0.33.2/base/Map.html"><code>Map</code></a>.</p></div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>
